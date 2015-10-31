@@ -13,6 +13,9 @@
 
 ### Environment variables
 
-- BANDCAMP_CS_CX - required, see https://console.developers.google.com/ -> APIs & auth -> Credentials
-- GOOGLE_API_KEY - required, see https://cse.google.com/cse/ -> setup -> basics -> search engine id
-- [MOJO_REDIS_URL](https://metacpan.org/pod/Mojo::Redis2#url) - optional, defaults to "redis://localhost:6379"
+- BANDCAMP_CS_CX 
+  - required, https://console.developers.google.com/ -> APIs & auth -> Credentials
+- GOOGLE_API_KEY
+  - required, https://cse.google.com/cse/ -> setup -> basics -> search engine id
+- [MOJO_REDIS_URL](https://metacpan.org/pod/Mojo::Redis2#url)
+  - optional, defaults to "redis://localhost:6379"
