@@ -8,7 +8,7 @@
 
 ### Dependencies
 
-- Redis
+- [[Redis|Redis]]
 - Google API with Google Custom Search enabled, results limited to bandcamp.com
 
 ### Environment variables
